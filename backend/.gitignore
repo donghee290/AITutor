@@ -1,0 +1,10 @@
+.env
+__pycache__/*
+*.pyc
+*.json
+*.jsonl
+chroma/*
+data/*
+chroma.log
+sessions.sqlite3
+.env.local
